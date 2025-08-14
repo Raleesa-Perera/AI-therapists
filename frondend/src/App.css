@@ -1,0 +1,104 @@
+/* General reset and body font (optional) */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background-color: #f9f9f9;
+}
+
+/* Navbar container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background-color: white;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Logo */
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  font-size: x-large;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.navbar-logo .icon {
+  color: #3498db;
+  margin-right: 8px;
+}
+
+/* Nav links */
+.navbar-links {
+  display: flex;
+  gap: 24px;
+  font-size: medium;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #4a4a4a;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: #f0f4f8;
+  color: #3498db;
+}
+
+.nav-item .icon {
+  font-size: 14px;
+}
+
+/* Active link */
+.nav-item.active {
+  background-color: #e6f0fa;
+  color: #3498db;
+}
+
+/* CTA button */
+.get-started {
+  padding: 8px 16px;
+  border: 1px solid #555aef;
+  background-color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s ease;
+  color: black;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.get-started:hover {
+  background-color: #f0f0f0;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #4a4a4a;
+  cursor: pointer;
+  padding: 6px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-item:hover {
+  background-color: #f0f4f8;
+  color: #3498db;
+}
+
+.nav-item.active,
+.nav-item:focus {
+  background-color: #e6f0fa;
+  color: #3498db;
+}
